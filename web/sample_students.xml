@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+    <student id="1011">
+        <first_name>Layla</first_name>
+        <last_name>Al Suwaidi</last_name>
+        <email>layla.alsuwaidi@example.com</email>
+        <major>Artificial Intelligence</major>
+        <study_year>1</study_year>
+    </student>
+    <student id="1012">
+        <first_name>Saeed</first_name>
+        <last_name>Al Marri</last_name>
+        <email>saeed.almarri@example.com</email>
+        <major>Computer Science</major>
+        <study_year>2</study_year>
+    </student>
+    <student id="1013">
+        <first_name>Hessa</first_name>
+        <last_name>Al Dhaheri</last_name>
+        <email>hessa.aldhaheri@example.com</email>
+        <major>Information Systems</major>
+        <study_year>1</study_year>
+    </student>
+</students>

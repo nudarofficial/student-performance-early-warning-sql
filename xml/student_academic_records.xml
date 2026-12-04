@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Student academic records (fictional sample data) -->
+<university name="Example University">
+    <academic_records semester="Fall 2026">
+        <student id="1001">
+            <first_name>Ahmed</first_name>
+            <last_name>Al Mansoori</last_name>
+            <email>ahmed.almansoori@example.com</email>
+            <major>Artificial Intelligence</major>
+            <study_year>2</study_year>
+            <courses>
+                <course code="DB101">
+                    <course_name>Database Management Systems</course_name>
+                    <credit_hours>3</credit_hours>
+                    <attendance_rate>95.00</attendance_rate>
+                    <assignment_score>92.00</assignment_score>
+                    <midterm_score>88.00</midterm_score>
+                    <final_exam_score>90.00</final_exam_score>
+                    <weighted_grade>90.0</weighted_grade>
+                    <performance_status>On Track</performance_status>
+                </course>
+                <course code="AI101">
+                    <course_name>Introduction to Artificial Intelligence</course_name>
+                    <credit_hours>3</credit_hours>
+                    <attendance_rate>92.00</attendance_rate>
+                    <assignment_score>88.00</assignment_score>
+                    <midterm_score>85.00</midterm_score>
+                    <final_exam_score>87.00</final_exam_score>
+                    <weighted_grade>86.7</weighted_grade>
+                    <performance_status>On Track</performance_status>
+                </course>
+            </courses>
+        </student>
+        <student id="1003">
+            <first_name>Omar</first_name>
+            <last_name>Khalid</last_name>
+            <email>omar.khalid@example.com</email>
+            <major>Information Systems</major>
+            <study_year>1</study_year>
+            <courses>
+                <course code="CS101">
+                    <course_name>Programming Fundamentals</course_name>
+                    <credit_hours>3</credit_hours>
+                    <attendance_rate>62.00</attendance_rate>
+                    <assignment_score>55.00</assignment_score>
+                    <midterm_score>48.00</midterm_score>
+                    <final_exam_score>45.00</final_exam_score>
+                    <weighted_grade>48.9</weighted_grade>
+                    <performance_status>At Risk</performance_status>
+                </course>
+                <course code="STAT201">
+                    <course_name>Statistics and Probability</course_name>
+                    <credit_hours>3</credit_hours>
+                    <attendance_rate>58.00</attendance_rate>
+                    <assignment_score>50.00</assignment_score>
+                    <midterm_score>52.00</midterm_score>
+                    <final_exam_score>40.00</final_exam_score>
+                    <weighted_grade>46.6</weighted_grade>
+                    <performance_status>At Risk</performance_status>
+                </course>
+            </courses>
+        </student>
+        <student id="1005">
+            <first_name>Yousef</first_name>
+            <last_name>Al Nuaimi</last_name>
+            <email>yousef.alnuaimi@example.com</email>
+            <major>Computer Science</major>
+            <study_year>1</study_year>
+            <courses>
+                <course code="ENG101">
+                    <course_name>Academic English</course_name>
+                    <credit_hours>2</credit_hours>
+                    <attendance_rate>75.00</attendance_rate>
+                    <assignment_score>70.00</assignment_score>
+                    <midterm_score>65.00</midterm_score>
+                    <final_exam_score>60.00</final_exam_score>
+                    <weighted_grade>64.5</weighted_grade>
+                    <performance_status>On Track</performance_status>
+                </course>
+                <course code="WEB201">
+                    <course_name>Web Development</course_name>
+                    <credit_hours>3</credit_hours>
+                    <attendance_rate>72.00</attendance_rate>
+                    <assignment_score>68.00</assignment_score>
+                    <midterm_score>58.00</midterm_score>
+                    <final_exam_score>55.00</final_exam_score>
+                    <weighted_grade>59.8</weighted_grade>
+                    <performance_status>At Risk</performance_status>
+                </course>
+            </courses>
+        </student>
+        <student id="1007">
+            <first_name>Khalid</first_name>
+            <last_name>Al Zaabi</last_name>
+            <email>khalid.alzaabi@example.com</email>
+            <major>Information Systems</major>
+            <study_year>1</study_year>
+            <courses>
+                <course code="MATH101">
+                    <course_name>Calculus I</course_name>
+                    <credit_hours>3</credit_hours>
+                    <attendance_rate>55.00</attendance_rate>
+                    <assignment_score>45.00</assignment_score>
+                    <midterm_score>50.00</midterm_score>
+                    <final_exam_score>42.00</final_exam_score>
+                    <weighted_grade>45.3</weighted_grade>
+                    <performance_status>At Risk</performance_status>
+                </course>
+                <course code="CS101">
+                    <course_name>Programming Fundamentals</course_name>
+                    <credit_hours>3</credit_hours>
+                    <attendance_rate>65.00</attendance_rate>
+                    <assignment_score>60.00</assignment_score>
+                    <midterm_score>55.00</midterm_score>
+                    <final_exam_score>58.00</final_exam_score>
+                    <weighted_grade>57.7</weighted_grade>
+                    <performance_status>At Risk</performance_status>
+                </course>
+            </courses>
+        </student>
+        <student id="1010">
+            <first_name>Aisha</first_name>
+            <last_name>Rahman</last_name>
+            <email>aisha.rahman@example.com</email>
+            <major>Information Systems</major>
+            <study_year>3</study_year>
+            <courses>
+                <course code="STAT201">
+                    <course_name>Statistics and Probability</course_name>
+                    <credit_hours>3</credit_hours>
+                    <attendance_rate>86.00</attendance_rate>
+                    <assignment_score>82.00</assignment_score>
+                    <midterm_score>77.00</midterm_score>
+                    <final_exam_score>80.00</final_exam_score>
+                    <weighted_grade>79.7</weighted_grade>
+                    <performance_status>On Track</performance_status>
+                </course>
+                <course code="ENG101">
+                    <course_name>Academic English</course_name>
+                    <credit_hours>2</credit_hours>
+                    <attendance_rate>99.00</attendance_rate>
+                    <assignment_score>96.00</assignment_score>
+                    <midterm_score>94.00</midterm_score>
+                    <final_exam_score>95.00</final_exam_score>
+                    <weighted_grade>95.0</weighted_grade>
+                    <performance_status>On Track</performance_status>
+                </course>
+            </courses>
+        </student>
+    </academic_records>
+</university>
