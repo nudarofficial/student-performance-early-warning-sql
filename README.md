@@ -89,7 +89,7 @@ WHERE student_id = 1001;
 
 **Total credit hours of all courses** (Query 8): `29`
 
-**Weighted grade** (Query 6, first rows)
+**Weighted grade** (Query 6, selected rows)
 
 | record_id | student_id | course_id | weighted_grade |
 |---|---|---|---|
@@ -121,8 +121,11 @@ WHERE student_id = 1001;
     ...
     <courses>
         <course code="CS101">
+            ...
             <attendance_rate>62.00</attendance_rate>
+            ...
             <midterm_score>48.00</midterm_score>
+            ...
             <weighted_grade>48.9</weighted_grade>
             <performance_status>At Risk</performance_status>
         </course>
